@@ -1,0 +1,16 @@
+name: Kpool isolated threshold evaluation
+on:
+  push:
+    branches:
+      - 'kpool/eval/threshold-20261129-eaa43e053c'
+      - 'kpool/changes/**'
+permissions:
+  contents: read
+jobs:
+  threshold-check:
+    name: threshold-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: sh check.sh sample.txt
