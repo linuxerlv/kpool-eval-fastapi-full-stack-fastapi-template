@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "fastapi/full-stack-fastapi-template",
+  "fork_repository": "linuxerlv/kpool-eval-fastapi-full-stack-fastapi-template",
+  "started_at": "2026-12-03T13:02:29.138165+00:00",
+  "cutoff": "2026-11-03T13:02:29.138165+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 12
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 13
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 10
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "master",
+  "upstream_head": "dd732e8771bd1304483dac9e5c9303ec59c5c05f",
+  "issues": 0,
+  "pull_requests": 25,
+  "cursor": "2026-12-03T13:02:29.138165+00:00",
+  "finished_at": "2026-12-03T13:02:44.059752+00:00"
+}

@@ -1,0 +1,822 @@
+[
+  {
+    "sha": "dd732e8771bd1304483dac9e5c9303ec59c5c05f",
+    "node_id": "C_kwDOCkP9LdoAKGRkNzMyZTg3NzFiZDEzMDQ0ODNkYWM5ZTVjOTMwM2VjNTljNWMwNWY",
+    "commit": {
+      "author": {
+        "name": "latest-changes[bot]",
+        "email": "313495250+latest-changes[bot]@users.noreply.github.com",
+        "date": "2026-12-03T09:35:51Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-03T09:35:51Z"
+      },
+      "message": "📝 Update release notes\n\n[skip ci]",
+      "tree": {
+        "sha": "47edd5ac99e481389a3bedf0fa00229f5845aa46",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/47edd5ac99e481389a3bedf0fa00229f5845aa46"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/dd732e8771bd1304483dac9e5c9303ec59c5c05f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrETf3CRC1aQ7uu5UhlAAAh8YQAKUQAkUkZNLN4gN8OMEqYwDj\nO1DDKhuBvXQYNdq5OxLX/6zrw6ooEV6uDLE5Eaf2PlHH8NMBBzvxE2Be1J8Tle68\ni8W+KMPSr8A6bvgdUY06WEnFfFtgJfXHE8DXCnj1Ypuiu/RBMfh5A9ivg5JABgYV\n6mIuwXw5sfNVXXzLsohUlSxwz3mXnZIa9a/DNfUgS54PHFsDM0745Ybuke4XRz4H\nffdmUfA5EDjvRtpk4v9S2JRd4V+FqBZG6iziS8B61vJu6+xhh11J0sL2fYAbo7pf\ny1hYRAuWfTFTRNoJCnozAE8LTvfGiNxsWhLBjNRO29jGh4EfBjMDWL4xcpy/o6gM\n8ehu+HbJrTljn7eA+OOeRrAy7y7QgRg3zXQzLnD/7n4KM2xlRFGNG+WuqAiy+lDf\nwNX+bPBjCFL1rqVUYxkzlXn3XyeJVbXGHK/3i3kftJfbrrE6pDTF2v41dtKdkHou\nBXoegGfLGNGxuFJKisLENGJSo/Pcd/kGepdG9UEHXcgXKSbeWjEfWGFpbRVX83qJ\nb0seAWusOlR1lTgpupEUl14naHLtKr7A1jCO32bjLhMn3BJe5ZBemfG0OO5ivtg6\n6umvVSTN5B+q/cIqu0rPwZ8vLjN5vXwi3pBQz56R4RZZoWkONFlbYVeEgsNByf0/\nBG3WIu/ToN0A/SxrmDy0\n=Iz3U\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 47edd5ac99e481389a3bedf0fa00229f5845aa46\nparent a99089d683114c54fc0aaebcaba0738d1b3f295c\nauthor latest-changes[bot] <313495250+latest-changes[bot]@users.noreply.github.com> 1796290551 +0000\ncommitter GitHub <noreply@github.com> 1796290551 +0000\n\n📝 Update release notes\n\n[skip ci]",
+        "verified_at": "2026-12-03T09:35:52Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/dd732e8771bd1304483dac9e5c9303ec59c5c05f",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/dd732e8771bd1304483dac9e5c9303ec59c5c05f",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/dd732e8771bd1304483dac9e5c9303ec59c5c05f/comments",
+    "author": {
+      "login": "latest-changes[bot]",
+      "id": 313495250,
+      "node_id": "BOT_kgDOEq-O0g",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4497293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/latest-changes%5Bbot%5D",
+      "html_url": "https://github.com/apps/latest-changes",
+      "followers_url": "https://api.github.com/users/latest-changes%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/latest-changes%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/latest-changes%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/latest-changes%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/latest-changes%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/latest-changes%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/latest-changes%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a99089d683114c54fc0aaebcaba0738d1b3f295c",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/a99089d683114c54fc0aaebcaba0738d1b3f295c",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/a99089d683114c54fc0aaebcaba0738d1b3f295c"
+      }
+    ]
+  },
+  {
+    "sha": "a99089d683114c54fc0aaebcaba0738d1b3f295c",
+    "node_id": "C_kwDOCkP9LdoAKGE5OTA4OWQ2ODMxMTRjNTRmYzBhYWViY2FiYTA3MzhkMWIzZjI5NWM",
+    "commit": {
+      "author": {
+        "name": "dependabot[bot]",
+        "email": "49699333+dependabot[bot]@users.noreply.github.com",
+        "date": "2026-12-03T09:35:46Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-03T09:35:46Z"
+      },
+      "message": "⬆ Bump the github-actions group with 3 updates (#2536)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+      "tree": {
+        "sha": "249c0444b929da21c2034b3c49d61391166d66d3",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/249c0444b929da21c2034b3c49d61391166d66d3"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/a99089d683114c54fc0aaebcaba0738d1b3f295c",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrETfyCRC1aQ7uu5UhlAAAbj0QAIWKo0LkN07DiAcRSnfpGtu6\nws0NLnN2OWNh4m+PNjDMjJf3UeavQv0lNMKLoLOUps3un3hSDXxOIz2RkFZFRL1p\nHroqs8+GRtWIVe+xT/aqS+MHjWcszNIDJfbDhqY+11fDTjUL+bTwxIXgggPWM1CT\nPF6YdKcaj15L7RR+sCMCux0u7JQTJqUPs4jXkUA6mC85HKBLDm/8sJ7sIIGxFJM8\nZ3/t17En0crtNP335XBmyXFDAn6Z7cQ1phjHe5UJVshJNxALzD4LB5QZabYmmj5e\nyQ3+A3ULWizsOw8mohYqRsQGkWOP3E/p24iqehYrNrW501u5URTP3NJiw46oHxqi\nPaSpS0UhMaqExH0SUpk5Rt+F2SIx6rEASq2I6A3NzDNVOfXy2i9sKjloKFSy10sI\nSiNUbtAq0PiW9UjG5ITeLgres02FjTWELQcsf29RWf3VNEqdPZE5CoTAJng9KaU7\nIkvbAXI1vU+mJalhg6kxCEoKRCp826/zdKV+0Tp994g+XxxZpkmlhuV5Wv/OGicR\nFmNRVoQTGBu2VX2fSec6HXoErsRSp8/lM6Ne+YIq8RYjZ4/b/+kjb3K2s+bH1AHy\nGi87M1RQn3fyRy7XUSYI0HroZHFQbmPJwZiFxv/hSL6X+bXW5MNCmqm8DGYrRIXz\nsecxZZu2B93x+6/QzD8R\n=2hjI\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 249c0444b929da21c2034b3c49d61391166d66d3\nparent c42701ebc369c1f077b891d179c8feb3834be576\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1796290546 +0100\ncommitter GitHub <noreply@github.com> 1796290546 +0100\n\n⬆ Bump the github-actions group with 3 updates (#2536)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "verified_at": "2026-12-03T09:35:47Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/a99089d683114c54fc0aaebcaba0738d1b3f295c",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/a99089d683114c54fc0aaebcaba0738d1b3f295c",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/a99089d683114c54fc0aaebcaba0738d1b3f295c/comments",
+    "author": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "node_id": "MDM6Qm90NDk2OTkzMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+      "html_url": "https://github.com/apps/dependabot",
+      "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c42701ebc369c1f077b891d179c8feb3834be576",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/c42701ebc369c1f077b891d179c8feb3834be576",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/c42701ebc369c1f077b891d179c8feb3834be576"
+      }
+    ]
+  },
+  {
+    "sha": "c42701ebc369c1f077b891d179c8feb3834be576",
+    "node_id": "C_kwDOCkP9LdoAKGM0MjcwMWViYzM2OWMxZjA3N2I4OTFkMTc5YzhmZWIzODM0YmU1NzY",
+    "commit": {
+      "author": {
+        "name": "latest-changes[bot]",
+        "email": "313495250+latest-changes[bot]@users.noreply.github.com",
+        "date": "2026-12-03T09:33:17Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-03T09:33:17Z"
+      },
+      "message": "📝 Update release notes\n\n[skip ci]",
+      "tree": {
+        "sha": "acbe15a879eebb603265cd95262c754e5cbd0b55",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/acbe15a879eebb603265cd95262c754e5cbd0b55"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/c42701ebc369c1f077b891d179c8feb3834be576",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrETddCRC1aQ7uu5UhlAAAfEkQAIsDsjtMjBNKUL8KMxD1y1AF\naz2PN0TqFrJrhSo1oLuiVFG5tbJ/FStE6Kg0QpbZ7u8OPNGaw6PssR/etk9ZVC92\nZdMv6ITqxeSJhgbwusY8oG6/KEgUIBJ9q2KkwgyYNx/gK9Xi8NUWdkgWWBsa3Nu+\nLExz2vLs989fZIsyljp3RJIJiYNbjSkuwF1ETD4y1Uuqv5NigJlpMGjPV0S5yAS2\nagzOsDpIvmBY61kEn2PGdV5ThYjZhfUabawbQYOx3s7R2Ik3cYo7GOQRoHIXWHCg\nAf+K7Gdy8sMZCyv4i18RTBdik+rFBB29Lkn17oeSjxMQmv7jK9ByE0W0NHDu9ayH\n0oazH0gusJkws2fYtDvUwKsRhd+qQREp4ny+2uBsxLzj4W+gY3ZF7B90fQs2UlL1\nQnZXpMRxKLRYk3dRNWpwG2ha8tJvo783zIge32P2ty9HH18kLzcBeXLWrTPPXWXB\ntul8fQ6g5Bs7cDNlx80HK05o93gX9P65byCYjgq5ysCNQs/7KZxQnwMBC1YGyv8o\nJ8AnYXcpk9nJ2cYtU/oD5I4QOi+QfdHxjlkRDRaqHRvk5Rk2VQ/gaRRQwCLtMWmk\n3bUjvSukbm50+xqMJit5taNBtknBNpsTx+FjsNIwA9njxpr4KRlFroa8SRBkvQye\nCWAyECxewv6t/ZXJx7N6\n=2W50\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree acbe15a879eebb603265cd95262c754e5cbd0b55\nparent 612c43131d2ffcfce43fbf183c6709dd95c003cc\nauthor latest-changes[bot] <313495250+latest-changes[bot]@users.noreply.github.com> 1796290397 +0000\ncommitter GitHub <noreply@github.com> 1796290397 +0000\n\n📝 Update release notes\n\n[skip ci]",
+        "verified_at": "2026-12-03T09:33:18Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/c42701ebc369c1f077b891d179c8feb3834be576",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/c42701ebc369c1f077b891d179c8feb3834be576",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/c42701ebc369c1f077b891d179c8feb3834be576/comments",
+    "author": {
+      "login": "latest-changes[bot]",
+      "id": 313495250,
+      "node_id": "BOT_kgDOEq-O0g",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4497293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/latest-changes%5Bbot%5D",
+      "html_url": "https://github.com/apps/latest-changes",
+      "followers_url": "https://api.github.com/users/latest-changes%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/latest-changes%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/latest-changes%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/latest-changes%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/latest-changes%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/latest-changes%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/latest-changes%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "612c43131d2ffcfce43fbf183c6709dd95c003cc",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/612c43131d2ffcfce43fbf183c6709dd95c003cc",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/612c43131d2ffcfce43fbf183c6709dd95c003cc"
+      }
+    ]
+  },
+  {
+    "sha": "612c43131d2ffcfce43fbf183c6709dd95c003cc",
+    "node_id": "C_kwDOCkP9LdoAKDYxMmM0MzEzMWQyZmZjZmNlNDNmYmYxODNjNjcwOWRkOTVjMDAzY2M",
+    "commit": {
+      "author": {
+        "name": "pr-submit[bot]",
+        "email": "314742883+pr-submit[bot]@users.noreply.github.com",
+        "date": "2026-12-03T09:33:13Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-03T09:33:13Z"
+      },
+      "message": "⬆ Bump pre-commit hooks (#2540)\n\nCo-authored-by: pr-submit[bot] <pr-submit[bot]@users.noreply.github.com>",
+      "tree": {
+        "sha": "cbb850e3f646018730b23e4938352554e89e4a2b",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/cbb850e3f646018730b23e4938352554e89e4a2b"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/612c43131d2ffcfce43fbf183c6709dd95c003cc",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrETdZCRC1aQ7uu5UhlAAAEckQAGykc3fqFLs1MwkKWLDsSQmt\nk3bcw+kOqZYkMQT0PBXQWQSr3JfbB2qp34fzCVNT4L+M6GaICM0CfF43JuUyWdPK\n0to3vVjyz8ehTAqjoz3O7NwOREPvc7bJRU/Yr6iJFdHNdlS/511V5GBPHdJ67eoB\na4Xlspq44dJrSFX6HGyEVYEatxiqbbG4TekVfO4S1MB4HWFRcucffK74q69h5WjS\nHv6TrI6ARW/3ZK4Uwj9i2N37A/JAkoW/+8FkPpUrcrHh6G8qbt9hutrXWnsS7khC\nbhP0YhJJz1gPk086sfSvfUzGiEjrFhji4+IWqwehB0485wzkX0XWtwBAHaKqM/tB\nTvmMy0U8NC+L4XiuvZzxkNFtzJM+ZrE861B7pnYAUTa2mr3hc++ZQf42Q2d6uaKL\nhs9nuxZLfmLL8ts43SIyQCHnWx03FmjgwdxrJTXIXZwesqvyFhbYxgpNEYy+b5fQ\nWEMEBY+qdpPe5AIAhb5Nme3USRUf+Jf/QkWtQpUQlyLbi8lvrOT7xooZVltlvzyc\nmfhE6QSoueoS+jh1rKaUJidhN/vnM9Ox9lQnsx3rvJv9lHnZhFCmscDMPx6KI2Ry\nwvfR6gv0PM8JYcdEkOi7KeN402GPpFtX0EqHDLtbFW2/SlC7nu/k2vK8h5IybJZo\nC32j7Oy1IilrSaY7l9zK\n=+Kxk\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cbb850e3f646018730b23e4938352554e89e4a2b\nparent f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd\nauthor pr-submit[bot] <314742883+pr-submit[bot]@users.noreply.github.com> 1796290393 +0100\ncommitter GitHub <noreply@github.com> 1796290393 +0100\n\n⬆ Bump pre-commit hooks (#2540)\n\nCo-authored-by: pr-submit[bot] <pr-submit[bot]@users.noreply.github.com>",
+        "verified_at": "2026-12-03T09:33:13Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/612c43131d2ffcfce43fbf183c6709dd95c003cc",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/612c43131d2ffcfce43fbf183c6709dd95c003cc",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/612c43131d2ffcfce43fbf183c6709dd95c003cc/comments",
+    "author": {
+      "login": "pr-submit[bot]",
+      "id": 314742883,
+      "node_id": "BOT_kgDOEsKYYw",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4529195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pr-submit%5Bbot%5D",
+      "html_url": "https://github.com/apps/pr-submit",
+      "followers_url": "https://api.github.com/users/pr-submit%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/pr-submit%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pr-submit%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pr-submit%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pr-submit%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/pr-submit%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/pr-submit%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/pr-submit%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pr-submit%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd"
+      }
+    ]
+  },
+  {
+    "sha": "f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+    "node_id": "C_kwDOCkP9LdoAKGY4YzZjMTQ3YjEyYmIxYzRkMzI1M2NjMWIwNmY4YjVlZjgxYjEwZGQ",
+    "commit": {
+      "author": {
+        "name": "latest-changes[bot]",
+        "email": "313495250+latest-changes[bot]@users.noreply.github.com",
+        "date": "2026-11-26T09:41:25Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-26T09:41:25Z"
+      },
+      "message": "📝 Update release notes\n\n[skip ci]",
+      "tree": {
+        "sha": "496fe84e71c0f4aaa90c8b5283c52356033684da",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/496fe84e71c0f4aaa90c8b5283c52356033684da"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB/7FCRC1aQ7uu5UhlAAAJB8QAKAjKePBaSA303e2m9TJ/fKz\nfWKNWeF9T57Yjl3hA2GDV5n4G8Oz4qPdn9l3zfV684xHfD6MvcgB37R3rfhqHM6j\n4omzWx1cfk9+Xn9kvPhD/igd0Q7/bsPB6TWP46TDn3drZCV3C+U/0uKOli0+Zi5n\nCCu0kmFrLwwFfwZWNhZR3Hk+Mr2W/8jppNI2xvM5gPH8CyeTDW+AsWKrskRIqD/0\nPdNdxxHrO7FhqMhEZTYWjaWsjtEo2NAdB0hAgaAp7gAh5S5sIUPTGOZKP1hMJSLR\nepvDLmoFANm9j96OzArKR++YjY4mEM8e/nkEhPH9IH1ON14Tj31oPgUmolxt+fPN\n/zyK2ammYiio91+GXfkSm8xjoyGxlUaPnN4L5IfzzI7fxL5Q82UPMnJVEEt4arMx\nrAoMK2rb3ZFm8rfL2gFXrH8TPwjWG67WAiXuyQskLghnTjIF9nsSQCcIckQCC8ms\nK7tHqI6Mu5ggsf0qXfW+Vw5y3cWB3YlPmOwvuRGCDkjJfXQnm3XL0l0jCMdnQxeM\n7laMU1hMnDE3qE0sFNkrcuArUEnyZ0oQ945ubFIXHOerj7o5ajLty06uXCG3McME\n3/HH83tG4waVn8IZzogCc+xanTNd3NYGjH+DSXjFAYnQQuuNh9+JYr58IykCau7P\nkU+lxCqb4ZkhmX7wNeAW\n=AOIJ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 496fe84e71c0f4aaa90c8b5283c52356033684da\nparent b849d42b8b0c0b49a2ca43a0524d5e795e33128f\nauthor latest-changes[bot] <313495250+latest-changes[bot]@users.noreply.github.com> 1795686085 +0000\ncommitter GitHub <noreply@github.com> 1795686085 +0000\n\n📝 Update release notes\n\n[skip ci]",
+        "verified_at": "2026-11-26T09:41:26Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/f8c6c147b12bb1c4d3253cc1b06f8b5ef81b10dd/comments",
+    "author": {
+      "login": "latest-changes[bot]",
+      "id": 313495250,
+      "node_id": "BOT_kgDOEq-O0g",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4497293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/latest-changes%5Bbot%5D",
+      "html_url": "https://github.com/apps/latest-changes",
+      "followers_url": "https://api.github.com/users/latest-changes%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/latest-changes%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/latest-changes%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/latest-changes%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/latest-changes%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/latest-changes%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/latest-changes%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/b849d42b8b0c0b49a2ca43a0524d5e795e33128f"
+      }
+    ]
+  },
+  {
+    "sha": "b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+    "node_id": "C_kwDOCkP9LdoAKGI4NDlkNDJiOGIwYzBiNDlhMmNhNDNhMDUyNGQ1ZTc5NWUzMzEyOGY",
+    "commit": {
+      "author": {
+        "name": "Yurii Motov",
+        "email": "109919500+YuriiMotov@users.noreply.github.com",
+        "date": "2026-11-26T09:41:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-26T09:41:19Z"
+      },
+      "message": "🔒️ Generate GH actions workflow lockfile and bump Zizmor (#2530)",
+      "tree": {
+        "sha": "1245c07a00372820f29277d0aa5a1e5072f0437e",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/1245c07a00372820f29277d0aa5a1e5072f0437e"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB/7ACRC1aQ7uu5UhlAAA1jgQACdCuCf28LuA2g3zkXMyqPiv\n14qY/19AbZh0BTDm2XnjWgOZbDBdqwOb61kG6MmVv4PvJ/f2DaPDNx2MuKt4HmlP\nIIuUU//qbxxz0qfQxyTLvRw7k5OFC1JmC90Z/j1/6KCythwjK+o6sXfYcgh+vCGW\nufwckd6DeL2JRyhAkVgHqXsZYUd+EiBMcP33Ycn2xY2U4d6lmNB9qSu4i4Hi+ZZ/\nt1P06HiU7sFGR9bAG5yToJ08woDFZ0n7rCBF7LOI90ZqgBmAJ2Rx1Qa5SyvlslPu\nygzdKWvOJWZf1mOi6gAAQjvuQQNWeUD66Hpu7fmJ280ik/Icaq/uagqQ+yRYCUKU\ndCP5ZH7133oR/ELvukOKcKqt2RfKPOSugmPcvfEVVk14xIkvo6tMfwAv1VaVVfas\nxIKnKqBZUnJbvjojE7n51FzD2ktUFLEMtdyQlSjiwG2eYMoO5yn88ex5nf3Ezl0Y\nZzbq4mJi+VKqaieUhJtJWu/O6977DXdWSVeGnDWy13xCI5tXUWVgC3SAB6qX0zS4\naKd38+B1usAGc+Ay2qwPk8r/vwD1DziAgQzqsUNU8qWGFb0burvN6ro/4PvMyG6o\nL+ol33mI1PFKyJiphzlZvoAf8nAmZqWPOCBw2IHfS+51tZ2tNGa0YuZYHEpAUmiv\nthGgHAhoZ6FnlJjIJIWv\n=U2vT\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 1245c07a00372820f29277d0aa5a1e5072f0437e\nparent 77e550a73bb49dd2967622c5ed11bf7a49603c93\nauthor Yurii Motov <109919500+YuriiMotov@users.noreply.github.com> 1795686079 +0100\ncommitter GitHub <noreply@github.com> 1795686079 +0100\n\n🔒️ Generate GH actions workflow lockfile and bump Zizmor (#2530)",
+        "verified_at": "2026-11-26T09:41:20Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/b849d42b8b0c0b49a2ca43a0524d5e795e33128f",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/b849d42b8b0c0b49a2ca43a0524d5e795e33128f/comments",
+    "author": {
+      "login": "YuriiMotov",
+      "id": 109919500,
+      "node_id": "U_kgDOBo09DA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109919500?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/YuriiMotov",
+      "html_url": "https://github.com/YuriiMotov",
+      "followers_url": "https://api.github.com/users/YuriiMotov/followers",
+      "following_url": "https://api.github.com/users/YuriiMotov/following{/other_user}",
+      "gists_url": "https://api.github.com/users/YuriiMotov/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/YuriiMotov/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/YuriiMotov/subscriptions",
+      "organizations_url": "https://api.github.com/users/YuriiMotov/orgs",
+      "repos_url": "https://api.github.com/users/YuriiMotov/repos",
+      "events_url": "https://api.github.com/users/YuriiMotov/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/YuriiMotov/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "77e550a73bb49dd2967622c5ed11bf7a49603c93",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/77e550a73bb49dd2967622c5ed11bf7a49603c93",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/77e550a73bb49dd2967622c5ed11bf7a49603c93"
+      }
+    ]
+  },
+  {
+    "sha": "77e550a73bb49dd2967622c5ed11bf7a49603c93",
+    "node_id": "C_kwDOCkP9LdoAKDc3ZTU1MGE3M2JiNDlkZDI5Njc2MjJjNWVkMTFiZjdhNDk2MDNjOTM",
+    "commit": {
+      "author": {
+        "name": "latest-changes[bot]",
+        "email": "313495250+latest-changes[bot]@users.noreply.github.com",
+        "date": "2026-11-16T13:14:57Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-16T13:14:57Z"
+      },
+      "message": "📝 Update release notes\n\n[skip ci]",
+      "tree": {
+        "sha": "d307eca14f2382e66ad1fd3e4c6d326dfdc10ef0",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/d307eca14f2382e66ad1fd3e4c6d326dfdc10ef0"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/77e550a73bb49dd2967622c5ed11bf7a49603c93",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+wHRCRC1aQ7uu5UhlAAAxjYQAAO1x+320gRZZwtYRofeRkjO\n+he+pgZ3H5TSL2ey4/Gi9G6r4TFY/Is7ned9/P4KuXzMQA8vB7PTEFmYwhugCPWp\nDop3YYNXqS/nMMYc1iWylRx6beXpIw4unytOMRezqbJ6xIfmhGN5lPvLMPR14pR5\nRrZZw8kRuVYK3Skg3vGXi88u4UJ2ekOHMAb0O2aZqBq16mwBp2fM0LSFIMBuT5CQ\nU4S1vbsmWlla15KqDEiTgeTYXud9MDpy5WIL4M+mjT3Vglf9IqWHobCj6I/+ro2v\nlt3mCI40DJB3Qop8Nt+hIU9iDFIvvenaDZz1aRj1/8wkM9JqrV787L3oD9trqn6y\n8gAJ8YLaNziFvc8OTvnQTP/56nAi0hj0tlX8B9PswIc2WXuTdcMewcyMiiVTlaCt\nTgbnbiuRFdxUBrhDwfiM+RYyCrLLtCitNmPpM9vuZJin7TmaoljKb7oHoH9Mf8Nr\nSr5I7FuyKJ3aZcP64Xan/wePSgCxXJF1FavVHX/hNbyKqrvBndSrTRUBDkJNjxcO\nMJlze5XEyXozRACpIf1xLVp092g7ppweNCgTdqYSM8WNEP4RBItZLjLPHvBmn1h3\nxqhpXUwEOmIhE6d+bf3d/TFD4G9y0yirIF7QmYv7xOIatPyEt6y0FftLrWQbQd2t\n76WwZELz5GAZvNhvVUWd\n=V+6K\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d307eca14f2382e66ad1fd3e4c6d326dfdc10ef0\nparent 2e01f9ca941daba3f831a497485be0597f9afd18\nauthor latest-changes[bot] <313495250+latest-changes[bot]@users.noreply.github.com> 1794834897 +0000\ncommitter GitHub <noreply@github.com> 1794834897 +0000\n\n📝 Update release notes\n\n[skip ci]",
+        "verified_at": "2026-11-16T13:14:58Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/77e550a73bb49dd2967622c5ed11bf7a49603c93",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/77e550a73bb49dd2967622c5ed11bf7a49603c93",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/77e550a73bb49dd2967622c5ed11bf7a49603c93/comments",
+    "author": {
+      "login": "latest-changes[bot]",
+      "id": 313495250,
+      "node_id": "BOT_kgDOEq-O0g",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4497293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/latest-changes%5Bbot%5D",
+      "html_url": "https://github.com/apps/latest-changes",
+      "followers_url": "https://api.github.com/users/latest-changes%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/latest-changes%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/latest-changes%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/latest-changes%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/latest-changes%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/latest-changes%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/latest-changes%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2e01f9ca941daba3f831a497485be0597f9afd18",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/2e01f9ca941daba3f831a497485be0597f9afd18",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/2e01f9ca941daba3f831a497485be0597f9afd18"
+      }
+    ]
+  },
+  {
+    "sha": "2e01f9ca941daba3f831a497485be0597f9afd18",
+    "node_id": "C_kwDOCkP9LdoAKDJlMDFmOWNhOTQxZGFiYTNmODMxYTQ5NzQ4NWJlMDU5N2Y5YWZkMTg",
+    "commit": {
+      "author": {
+        "name": "dependabot[bot]",
+        "email": "49699333+dependabot[bot]@users.noreply.github.com",
+        "date": "2026-11-16T13:14:53Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-16T13:14:53Z"
+      },
+      "message": "⬆ Bump dnspython from 2.9.0 to 2.9.2 (#2529)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+      "tree": {
+        "sha": "3c157e834bd244b7c870f42e6f488db70d16befc",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/3c157e834bd244b7c870f42e6f488db70d16befc"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/2e01f9ca941daba3f831a497485be0597f9afd18",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+wHNCRC1aQ7uu5UhlAAAWUwQAJfT7C2dfwvrwBB/YvZU4iiv\njEGK3/IAU2IKx9Kl46mk0a1hKIxH8RNhcXXAkQFsYQS41zNteaR/9M0XUR3o/xPS\nu3nfLA7UenRI+BCHRJbj5zj0LaQrhpV/0SAzF8gAB67hyRtj9yGDh5yUQ0czqNsa\no3qkh9UYo2tqEgRe6zRKYRAnNwOhwM9UHu71UrhQWBq/Ed8WF4UL/HaioIGidcac\nad6XyWrMOy3m1Vzr+omWaewASgGDoNskRrEsKzDDph0zVu5HJqkZZDf0wtnMocSP\nb4PDx2nN7M29aGUBCvcz42KR7CHE2SSEV7mB82tDrzbVBmaAp7qKiK6Qs6lkrzgL\nZvOdt0O07B1k8oQHPFI7A5GlbufRFGYSPLCLMwi8aCkHcttYsqYWtI7XXpV/67Zd\nbFYN4/iaX6JSd/ggrIMX8/SHldspDPSSKYs9cEm4VKCFKAdFtQ7sa3tGZIztOms6\nx+byzVrSchMYkzKEDhtYCsJMB1AIO3qJAuB1rLXX1MMGOa1FKd0rvrXKWBpctZh5\nTf2YBax/NMRVf0rqlQeYomQHgEQ2rB2nWsM6Cz3jTKGHCcMEsbVObHmRfl02ttp8\nerq4oL2qgbQ4DQ+KIC2RKfgvn2JC+bTX3NZXqJxLeU2eAwJIvX7TEm5TNy91X0/0\nYnmHgze3IZqHsXT0Mymd\n=WUCk\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3c157e834bd244b7c870f42e6f488db70d16befc\nparent aabb90126964a164e02aff39e7c385bb0598236d\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1794834893 +0100\ncommitter GitHub <noreply@github.com> 1794834893 +0100\n\n⬆ Bump dnspython from 2.9.0 to 2.9.2 (#2529)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+        "verified_at": "2026-11-16T13:14:53Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/2e01f9ca941daba3f831a497485be0597f9afd18",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/2e01f9ca941daba3f831a497485be0597f9afd18",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/2e01f9ca941daba3f831a497485be0597f9afd18/comments",
+    "author": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "node_id": "MDM6Qm90NDk2OTkzMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+      "html_url": "https://github.com/apps/dependabot",
+      "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "aabb90126964a164e02aff39e7c385bb0598236d",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/aabb90126964a164e02aff39e7c385bb0598236d",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/aabb90126964a164e02aff39e7c385bb0598236d"
+      }
+    ]
+  },
+  {
+    "sha": "aabb90126964a164e02aff39e7c385bb0598236d",
+    "node_id": "C_kwDOCkP9LdoAKGFhYmI5MDEyNjk2NGExNjRlMDJhZmYzOWU3YzM4NWJiMDU5ODIzNmQ",
+    "commit": {
+      "author": {
+        "name": "latest-changes[bot]",
+        "email": "313495250+latest-changes[bot]@users.noreply.github.com",
+        "date": "2026-11-03T13:46:49Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-03T13:46:49Z"
+      },
+      "message": "📝 Update release notes\n\n[skip ci]",
+      "tree": {
+        "sha": "ab25b0068f631ab6666539c89c5edebdc549b41f",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/ab25b0068f631ab6666539c89c5edebdc549b41f"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/aabb90126964a164e02aff39e7c385bb0598236d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6eXJCRC1aQ7uu5UhlAAANFIQAKAHVe88xTl82YzOU17ErR/z\nIocVCbKGfegB85zki4H8VlHSWO9BWRxhPX0xOuel/HHNtQvf3jgX84xqnWxqOPpA\nVu9YJILlKm6bPdWUjTT6TwfVzWhvQxGHzHFpWHX/mebwG6sUHYPVS/p2e60dVjhG\nVbqUZ0uGMSHmUNU6mwHCyyHnYDXJTETp1TnpNq87QafCBHDS66MQBD2mmBywVPds\nqdu854VgLIMfQJ+4C0YiUmMKUQbBOpzkMEjJXJJxbPn7c+s1uJ7cGyPNzTMer1oD\nSb+6F8HWx103wm4pFJhHD92LLF57b3mrxVjHnO2/N/LuJuYWCujQtz9tYVvu3N92\nf+IPyc6li6gS8OT58ISounzbwXJhvnVnbPhNCHPgxTkkMv6W4rNrrtqUVffcqUAb\nxNp7wvgL1IHPpUOuZp44m37yvKN7NNLrJv4pC9RjSad7GP5z6fgE7fgvGw7LYi8c\n8ePvcMGCAqD/FMjHgfr1nvp3M0GbIFcbmUXEMZ19DmtaQSGGkbYRwg9WBsOFniaS\nUtmLhpXb2xKao8ofgZGqrFhGCDja/yXkvQZcap0wh0mxSx6OrCxEzwAgUFUb6ifK\naSxsnOkekS3okj3W77TYqXgekw5XeQRzQWFSg4AelxCsYOdfPK/cWD+PAJw/RQ2Q\n949wj0tkKN51sAYKz68/\n=mAYI\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ab25b0068f631ab6666539c89c5edebdc549b41f\nparent 42e7ed7df3ea23e8203997a4856c4916437221e6\nauthor latest-changes[bot] <313495250+latest-changes[bot]@users.noreply.github.com> 1793713609 +0000\ncommitter GitHub <noreply@github.com> 1793713609 +0000\n\n📝 Update release notes\n\n[skip ci]",
+        "verified_at": "2026-11-03T13:46:49Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/aabb90126964a164e02aff39e7c385bb0598236d",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/aabb90126964a164e02aff39e7c385bb0598236d",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/aabb90126964a164e02aff39e7c385bb0598236d/comments",
+    "author": {
+      "login": "latest-changes[bot]",
+      "id": 313495250,
+      "node_id": "BOT_kgDOEq-O0g",
+      "avatar_url": "https://avatars.githubusercontent.com/in/4497293?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/latest-changes%5Bbot%5D",
+      "html_url": "https://github.com/apps/latest-changes",
+      "followers_url": "https://api.github.com/users/latest-changes%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/latest-changes%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/latest-changes%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/latest-changes%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/latest-changes%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/latest-changes%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/latest-changes%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/latest-changes%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "42e7ed7df3ea23e8203997a4856c4916437221e6",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/42e7ed7df3ea23e8203997a4856c4916437221e6",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/42e7ed7df3ea23e8203997a4856c4916437221e6"
+      }
+    ]
+  },
+  {
+    "sha": "42e7ed7df3ea23e8203997a4856c4916437221e6",
+    "node_id": "C_kwDOCkP9LdoAKDQyZTdlZDdkZjNlYTIzZTgyMDM5OTdhNDg1NmM0OTE2NDM3MjIxZTY",
+    "commit": {
+      "author": {
+        "name": "dependabot[bot]",
+        "email": "49699333+dependabot[bot]@users.noreply.github.com",
+        "date": "2026-11-03T13:46:45Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-03T13:46:45Z"
+      },
+      "message": "⬆ Bump the npm-packages group across 1 directory with 30 updates (#2525)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Yurii Motov <yurii.motov.monte@gmail.com>\nCo-authored-by: pr-push[bot] <pr-push[bot]@users.noreply.github.com>",
+      "tree": {
+        "sha": "17adb3854bda655633863489e808af794675c30c",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/trees/17adb3854bda655633863489e808af794675c30c"
+      },
+      "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/git/commits/42e7ed7df3ea23e8203997a4856c4916437221e6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6eXFCRC1aQ7uu5UhlAAANFQQAC1jaIrVD0OnyFayjjINqD9V\nZRSvV1lWRRCKsw0d/4OvRjKPyLULwnuWpHT8o4sNz/r0LBhWZTLVPWZGomDj69ix\nVLNpnTp6tVPsn/1QXe/yw816tex6WVvQRe686uNEhjJvaVZ52a3QR6j4iwhqPngS\nr8Rc3Xkg+HUqmPwsl+s7oyvrFYhbtlZQ4AyuJqWLMXTRSKAO6B6Ixhn2+oZbFMcv\nV6xNyLrNewSlx5JkGo3Yl4N+xTbJGoMlz3tZbqgDZrW87miRM+wJth14h9iNQT1J\nVgp1Abw5ITOMRZwzFAYuCLweMmidUonNKbqOS36hzc1ahr7dbOALT8o4fJwvuQbW\nZJJPBZ8vYOFjjDOpr2Es5nR54Td+AWerHHxMwusZTDBgR4fezhbTShn2N5OIlpWJ\nMqy2M1d7Q7kLh2e0LZRbSTNDhZmMm98zru/4FCm2b8+MNr68WZwTbmoMhBTlEhah\n6bKqfb5VFvWK5IAlOZ5EYziTLRJB/oJ1E9fLHWpljGAL1q1KHkQWfYt5fdPvhYNi\nowXgdSsl8rYzRPw+PXlwh/ouVnvLQdBqIeCRg9aIBFWRJP5FbqZ2pFrMGd5gALOT\nCtcxHMmhDe8fO/pFER3Fww9UfmQYwf4xob95MfiWudD61fLa9umphie7zASJ/bvN\n7rXRLHItX31eqrjLEnTC\n=xaLQ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 17adb3854bda655633863489e808af794675c30c\nparent 9c81b46ff7e250fffdbfa1b258746c849f9bcbb4\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1793713605 +0100\ncommitter GitHub <noreply@github.com> 1793713605 +0100\n\n⬆ Bump the npm-packages group across 1 directory with 30 updates (#2525)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>\nCo-authored-by: Yurii Motov <yurii.motov.monte@gmail.com>\nCo-authored-by: pr-push[bot] <pr-push[bot]@users.noreply.github.com>",
+        "verified_at": "2026-11-03T13:46:45Z"
+      }
+    },
+    "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/42e7ed7df3ea23e8203997a4856c4916437221e6",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/42e7ed7df3ea23e8203997a4856c4916437221e6",
+    "comments_url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/42e7ed7df3ea23e8203997a4856c4916437221e6/comments",
+    "author": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "node_id": "MDM6Qm90NDk2OTkzMzM=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+      "html_url": "https://github.com/apps/dependabot",
+      "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9c81b46ff7e250fffdbfa1b258746c849f9bcbb4",
+        "url": "https://api.github.com/repos/fastapi/full-stack-fastapi-template/commits/9c81b46ff7e250fffdbfa1b258746c849f9bcbb4",
+        "html_url": "https://github.com/fastapi/full-stack-fastapi-template/commit/9c81b46ff7e250fffdbfa1b258746c849f9bcbb4"
+      }
+    ]
+  }
+]
